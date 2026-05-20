@@ -2,7 +2,7 @@
 
 A high-performance, vectorized implementation of the **Proximal Policy Optimization (PPO)** algorithm built from scratch in **PyTorch** to solve complex continuous and discrete control tasks within the **Gymnasium** ecosystem. 
 
-## 🏗️ System Architecture
+##  System Architecture
 
 This framework deploys a parallelized rollout collection network that accelerates training execution speeds by aggregating data over vector environments simultaneously before running policy matrix optimizations.
 
